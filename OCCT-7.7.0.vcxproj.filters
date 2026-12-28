@@ -21,5 +21,8 @@
     <ClCompile Include="example\导出stp文件.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="example\gp_and_axis.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

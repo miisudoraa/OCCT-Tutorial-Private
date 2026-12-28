@@ -2,11 +2,15 @@
 //
 
 #include <iostream>
-#include <导出stp文件.cpp>
+// 当前案例：案例 01 点线面
+#include <gp_and_axis.cpp>
+// 上一个案例：导出 stp 文件（需要时恢复这一行）
+//#include <导出stp文件.cpp>
 
 int main()
 {
-    exportStepFile();
+    gp_and_axis_Test();
+    //exportStepFile();
 }
 
 // 运行程序: Ctrl + F5 或调试 >“开始执行(不调试)”菜单
