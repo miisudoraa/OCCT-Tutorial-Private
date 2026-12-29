@@ -143,6 +143,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="example\gp_and_axis.cpp" />
+    <ClCompile Include="example\line_and_face.cpp" />
     <ClCompile Include="example\导出stp文件.cpp" />
     <ClCompile Include="OCCT-7.7.0.cpp" />
   </ItemGroup>

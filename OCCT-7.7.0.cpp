@@ -4,12 +4,14 @@
 #include <iostream>
 // 当前案例：案例 01 点线面
 #include <gp_and_axis.cpp>
+#include <line_and_face.cpp>
 // 上一个案例：导出 stp 文件（需要时恢复这一行）
 //#include <导出stp文件.cpp>
 
 int main()
 {
-    gp_and_axis_Test();
+    //gp_and_axis_Test();
+    line_and_face_Test();
     //exportStepFile();
 }
 
